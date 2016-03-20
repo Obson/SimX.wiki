@@ -1,5 +1,7 @@
 # The SimX Wiki
 ## Introduction
+SimX is a simple economic modelling system written in C++ using Code::Blocks with the wxSmith framework.
+
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis magna libero, aliquam a enim et, luctus blandit eros. Quisque pharetra nunc id ipsum pretium ultricies. Donec rhoncus ipsum quis risus cursus, ac viverra turpis ullamcorper. In viverra vulputate pulvinar. Cras tempor nec felis et pretium. Fusce tempus odio sed augue facilisis feugiat. Fusce placerat at lectus a tempus. Integer rutrum odio tincidunt, aliquet turpis a, maximus lorem. Phasellus id neque non libero lacinia vestibulum in non lectus. Vivamus arcu nisi, facilisis sed mi sit amet, rutrum euismod nisi. Nam imperdiet luctus ipsum, eget varius erat pulvinar a. 
 ## Sectoral Analysis
 Sed ultricies, nisl non suscipit efficitur, mi quam viverra felis, nec pretium dui risus vel turpis. Vestibulum cursus arcu eget pulvinar placerat. Nam luctus erat placerat eros dignissim rhoncus. Donec euismod leo id turpis varius tincidunt. Pellentesque ornare felis nec eros luctus euismod. Nunc vitae facilisis augue. Interdum et malesuada fames ac ante ipsum primis in faucibus. Pellentesque suscipit pellentesque dui sit amet pretium. Nullam convallis diam sed nibh lobortis mollis. Proin consectetur nisi at tincidunt tincidunt. 
