@@ -8,7 +8,7 @@ Conceptually the model is based on the idea of sectoral balances and inter-secto
 
 'Probes' and 'parameters' are also allowed. A probe is a quantity that is dependent on (is a function of) other quantities but no quantities are dependent on it. A parameter is in a sense a 'constant', that is, its numerical value is fixed at the start of a run, but is thereafter unchanged. Parameters can be set quickly and easily, so that a run can be repeated (or extended) with different parameter values, and the effect of the changes on the model's behaviour monitored.
 
-There is currently no online help (none of the 'Help' buttons actually does anything) and there is no tutorial as yet. I have however written a document that describes its use in investigating some of the propositions of Modern Money Theory, and plan to adapt this as an introductory tutorial. It's included here as rational-economics.pdf.
+There is currently no online help (none of the 'Help' buttons actually does anything) and there is no tutorial as yet. I have however written a document that describes its use in investigating some of the propositions of Modern Money Theory, and may adapt this as an introductory tutorial. It's included here as rational-economics.pdf.
 
 ### Defining Sectors
 Nulla facilisi. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean eu metus interdum, congue nibh eget, viverra urna. Duis a augue nec quam scelerisque elementum feugiat eget orci. Nam ornare ligula a magna iaculis, in aliquam felis blandit. Aliquam commodo ornare nibh, ut egestas arcu sollicitudin sit amet. Integer fermentum nunc eget odio convallis sagittis eget vel mauris. 
